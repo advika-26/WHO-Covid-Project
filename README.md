@@ -104,12 +104,20 @@ Analysis of 8,133 real COVID-19 clinical trials sourced from ClinicalTrials.gov 
 - Observational studies had far larger average enrollment (68,135) than Interventional (11,522)
 - Only 13% of trials were directly funded by Industry most funded by hospitals and universities
 
+**Query 1 — Countries with Most COVID-19 Trials**
 ![Query 1 - Countries](covid/Query%201%20SQL.png)
-![Query 2 - Phases](covid/Query%202%20SQL.png)
-![Query 3 - Status](covid/Query%203%20SQL.png)
-![Query 4 - Enrollment](covid/Query%204%20SQL.png)
-![Query 5 - Funding](covid/Query%205%20SQL.png)
 
+**Query 2 — Most Common Trial Phases**
+![Query 2 - Phases](covid/Query%202%20SQL.png)
+
+**Query 3 — Trial Status Breakdown**
+![Query 3 - Status](covid/Query%203%20SQL.png)
+
+**Query 4 — Average Enrollment by Study Type**
+![Query 4 - Enrollment](covid/Query%204%20SQL.png)
+
+**Query 5 — Funding Sources**
+![Query 5 - Funding](covid/Query%205%20SQL.png)
 ---
 
 *More projects coming soon SQL and Power BI*
