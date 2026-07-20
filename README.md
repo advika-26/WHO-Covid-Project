@@ -5,14 +5,16 @@ I am building my data skills in Excel, SQL and Power BI.
 
 ---
 
-## Project 1 — WHO Global Life Expectancy Analysis
+# 🌍 WHO Global Life Expectancy Analysis
 
-**Tool:** Excel  
-**Data:** WHO World Health Statistics 2020  
+Analysis of the WHO World Health Statistics 2020 dataset, covering life expectancy trends across 180+ countries — explored through Excel, SQL, and Power BI.
+
+## Excel — Data Cleaning & Visualisation
+
 **Skills:** Data cleaning, Pivot Tables, Data Visualisation
 
 ### What I did
-- Cleaned raw WHO dataset  fixed decimal formatting, removed redundant columns and renamed headers
+- Cleaned raw WHO dataset — fixed decimal formatting, removed redundant columns and renamed headers
 - Built a pivot table to compare life expectancy across 180+ countries
 - Created a bar chart of the top 10 countries by life expectancy in 2019
 
@@ -21,12 +23,11 @@ I am building my data skills in Excel, SQL and Power BI.
 - Lesotho had the lowest life expectancy in 2019
 - Western European and East Asian countries dominate the top 10
 
-![Top 10 Countries](top10_life_expectancy.png)
+![Top 10 Countries](life%20expectancy/top10_life_expectancy.png)
 
-## Project 2 — WHO Life Expectancy SQL Analysis
+## SQL Analysis
 
-**Tool:** SQL (SQLite via DB Fiddle)  
-**Data:** WHO World Health Statistics 2020  
+**Tool:** SQLite via DB Fiddle  
 **Skills:** SELECT, WHERE, ORDER BY, AVG, COUNT, ROUND
 
 ### Queries Written
@@ -39,12 +40,10 @@ I am building my data skills in Excel, SQL and Power BI.
 - Lesotho and Nigeria below 60 years
 - 12 out of 17 countries exceed 75 years with an average of 80.48
 
-[View SQL Fiddle here] https://www.db-fiddle.com/f/r5D2GmUBCvic9JRogpg3bU/2
+[View SQL Fiddle here](https://www.db-fiddle.com/f/r5D2GmUBCvic9JRogpg3bU/2)
 
-## Project 3 — WHO Life Expectancy Power BI Dashboard
+## Power BI Dashboard
 
-**Tool:** Power BI  
-**Data:** WHO World Health Statistics 2020  
 **Skills:** Data visualisation, Filtering, Clustered bar charts, Card visuals
 
 ### What I did
@@ -58,12 +57,17 @@ I am building my data skills in Excel, SQL and Power BI.
 - Women outlive men in every single country in the dataset
 - Global average life expectancy is 70.25 years
 
-![Power BI Dashboard](image_2026-06-23_161711465.png)
+![Power BI Dashboard](life%20expectancy/image_2026-06-23_161711465.png)
 
-## Project 4 — COVID-19 Clinical Trials Analysis
+---
 
-**Tool:** Excel  
-**Data:** ClinicalTrials.gov  8,133 COVID-19 clinical trials  
+# 🦠 COVID-19 Clinical Trials Analysis
+
+Analysis of 8,133 real COVID-19 clinical trials sourced from ClinicalTrials.gov — explored through Excel and SQL.
+
+## Excel — Data Cleaning & Treemap Visualisation
+
+**Data:** ClinicalTrials.gov — 8,133 COVID-19 clinical trials  
 **Skills:** Data cleaning, Pivot Tables, Treemap Visualisation
 
 ### What I did
@@ -79,12 +83,11 @@ I am building my data skills in Excel, SQL and Power BI.
 - Convalescent Plasma was the most common biological intervention
 - Large number of trials had unknown interventions showing the rushed nature of early COVID research
 
-![COVID Treemap](Covid%20trial%20treemap.png)
+![COVID Treemap](covid/Covid%20trial%20treemap.png)
 
-## Project 5 — COVID-19 Clinical Trials SQL Analysis
+## SQL Analysis
 
-**Tool:** SQL (SQLite via SQLiteOnline)  
-**Data:** ClinicalTrials.gov — 8,133 COVID-19 clinical trials  
+**Tool:** SQLite via SQLiteOnline  
 **Skills:** SELECT, COUNT, GROUP BY, ORDER BY, AVG, CAST, WHERE
 
 ### Questions I answered with SQL
@@ -101,11 +104,12 @@ I am building my data skills in Excel, SQL and Power BI.
 - Observational studies had far larger average enrollment (68,135) than Interventional (11,522)
 - Only 13% of trials were directly funded by Industry — most funded by hospitals and universities
 
-![Query 1 - Countries](Query%201%20SQL.png)
-![Query 2 - Phases](Query%202%20SQL.png)
-![Query 3 - Status](Query%203%20SQL.png)
-![Query 4 - Enrollment](Query%204%20SQL.png)
-![Query 5 - Funding](Query%205%20SQL.png)
+![Query 1 - Countries](covid/Query%201%20SQL.png)
+![Query 2 - Phases](covid/Query%202%20SQL.png)
+![Query 3 - Status](covid/Query%203%20SQL.png)
+![Query 4 - Enrollment](covid/Query%204%20SQL.png)
+![Query 5 - Funding](covid/Query%205%20SQL.png)
 
+---
 
 *More projects coming soon — SQL and Power BI*
