@@ -1,123 +1,97 @@
-# Data Portfolio
+# Health Data Projects: COVID-19 Trials and Life Expectancy
 
-Hi! I'm Advika, an incoming MSc Biotechnology and Business student at UCD Dublin.
-I am building my data skills in Excel, SQL and Power BI.
+Two projects using public health data, Excel and SQL.
 
----
-
-# 🌍 WHO Global Life Expectancy Analysis
-
-Analysis of the WHO World Health Statistics 2020 dataset, covering life expectancy trends across 180+ countries explored through Excel, SQL, and Power BI.
-
-## Excel — Data Cleaning & Visualisation
-
-**Skills:** Data cleaning, Pivot Tables, Data Visualisation
-
-### What I did
-- Cleaned raw WHO dataset fixed decimal formatting, removed redundant columns and renamed headers
-- Built a pivot table to compare life expectancy across 180+ countries
-- Created a bar chart of the top 10 countries by life expectancy in 2019
-
-### Key Findings
-- Japan had the highest life expectancy in 2019 at 84.26 years
-- Lesotho had the lowest life expectancy in 2019
-- Western European and East Asian countries dominate the top 10
-
-![Top 10 Countries](life%20expectancy/top10_life_expectancy.png)
-
-## SQL Analysis
-
-**Tool:** SQLite via DB Fiddle  
-**Skills:** SELECT, WHERE, ORDER BY, AVG, COUNT, ROUND
-
-### Queries Written
-- Ranked all countries by life expectancy
-- Filtered countries with life expectancy below 60
-- Calculated average life expectancy for high performing countries
-
-### Key Findings
-- Japan highest at 84.26 years
-- Lesotho and Nigeria below 60 years
-- 12 out of 17 countries exceed 75 years with an average of 80.48
-
-[View SQL Fiddle here](https://www.db-fiddle.com/f/r5D2GmUBCvic9JRogpg3bU/2)
-
-## Power BI Dashboard
-
-**Skills:** Data visualisation, Filtering, Clustered bar charts, Card visuals
-
-### What I did
-- Loaded cleaned WHO dataset into Power BI
-- Built a bar chart ranking countries by life expectancy in 2019
-- Built a clustered bar chart comparing Male vs Female life expectancy
-- Added a card showing global average life expectancy of 70.25 years
-
-### Key Findings
-- Japan has the highest life expectancy in 2019
-- Women outlive men in every single country in the dataset
-- Global average life expectancy is 70.25 years
-
-![Power BI Dashboard](life%20expectancy/image_2026-06-23_161711465.png)
+1. [COVID-19 clinical trials](#1-covid-19-clinical-trials): what was tested, by whom, and at what stage?
+2. [Life expectancy](#2-life-expectancy-in-2019): how does it differ between countries?
 
 ---
 
-# 🦠 COVID-19 Clinical Trials Analysis
+## 1. COVID-19 clinical trials
 
-Analysis of 8,133 real COVID-19 clinical trials sourced from ClinicalTrials.gov explored through Excel and SQL.
-
-## Excel — Data Cleaning & Treemap Visualisation
-
-**Data:** ClinicalTrials.gov 8,133 COVID-19 clinical trials  
-**Skills:** Data cleaning, Pivot Tables, Treemap Visualisation
+I analysed 8,132 COVID-19 trials from [ClinicalTrials.gov](https://clinicaltrials.gov/).
 
 ### What I did
-- Cleaned 8,133 rows of real COVID-19 clinical trial data from ClinicalTrials.gov
-- Removed irrelevant columns and fixed data entry errors across multiple columns
-- Extracted primary interventions, conditions, sponsors and countries from messy multi-value cells
-- Built a pivot table to identify the most trialled drugs and interventions
-- Created a Treemap chart to visualise intervention frequency
 
-### Key Findings
-- Hydroxychloroquine was the most trialled drug with 75 trials
-- Remdesivir, Ivermectin, Tocilizumab and Favipiravir featured heavily
-- Convalescent Plasma was the most common biological intervention
-- Large number of trials had unknown interventions showing the rushed nature of early COVID research
+- **Cleaned the data in Excel:** fixed entry errors, removed columns I did not need, and separated cells that held several values.
+- **Kept missing data visible:** labelled missing phases and treatments as "Unknown" instead of deleting those trials.
+- **Asked 5 questions with SQL:** [see the queries](covid/covid_sql_queries.sql).
 
-![COVID Treemap](covid/Covid%20trial%20treemap.png)
+### Main findings
 
-## SQL Analysis
+- **Phase 2 was the most common recorded phase,** with 907 trials, followed by Phase 3 with 623.
+- **Many trials have no useful phase.** 3,547 are "Unknown" and 1,816 are "Not Applicable". Studies that only observe people do not have a phase.
+- **The United States had the most trials (1,780),** about twice as many as France (894).
+- **2,660 trials were completed** and 2,563 were still recruiting when the data was downloaded.
+- **Industry alone funded 1,069 trials (13%).** Most of the rest are marked "Other", which covers groups such as universities and hospitals.
+- **Hydroxychloroquine was the most tested drug,** counting the main treatment listed for each trial.
 
-**Tool:** SQLite via SQLiteOnline  
-**Skills:** SELECT, COUNT, GROUP BY, ORDER BY, AVG, CAST, WHERE
+![Treemap of the most common COVID-19 trial treatments. The largest group is Unknown.](covid/covid_trial_treemap.png)
 
-### Questions I answered with SQL
-1. Which countries ran the most COVID-19 clinical trials?
-2. Which trial phases were most common?
-3. What was the breakdown of trial statuses?
-4. Which study types had the highest average enrollment?
-5. Which funding sources sponsored the most trials?
+### Limits
 
-### Key Findings
-- United States ran the most COVID trials (1,780) more than double France (894)
-- Phase 2 was the most common trial phase (907 trials)
-- More trials were Completed (2,660) than still Recruiting (2,563)
-- Observational studies had far larger average enrollment (68,135) than Interventional (11,522)
-- Only 13% of trials were directly funded by Industry most funded by hospitals and universities
+- The treatment chart uses one main treatment per trial, so trials testing several treatments are simplified.
+- Average trial size is affected by a few very large studies. Observational studies average 68,135 people and interventional studies 11,522, so these averages do not describe a typical trial.
+- 1,596 trials are grouped under the country "Other".
 
-**Query 1 — Countries with Most COVID-19 Trials**
-![Query 1 - Countries](covid/Query%201%20SQL.png)
+<details>
+<summary>See the SQL results</summary>
 
-**Query 2 — Most Common Trial Phases**
-![Query 2 - Phases](covid/Query%202%20SQL.png)
+These screenshots show the original results. Queries 2 and 4 include one extra row holding the column heading. The queries in this repository now leave that row out.
 
-**Query 3 — Trial Status Breakdown**
-![Query 3 - Status](covid/Query%203%20SQL.png)
+**Countries with the most trials**
 
-**Query 4 — Average Enrollment by Study Type**
-![Query 4 - Enrollment](covid/Query%204%20SQL.png)
+![Query 1 result: trials by country](covid/query_1.png)
 
-**Query 5 — Funding Sources**
-![Query 5 - Funding](covid/Query%205%20SQL.png)
+**Trials by phase**
+
+![Query 2 result: trials by phase](covid/query_2.png)
+
+**Trials by status**
+
+![Query 3 result: trials by status](covid/query_3.png)
+
+**Average enrollment by study type**
+
+![Query 4 result: average enrollment by study type](covid/query_4.png)
+
+**Trials by funder**
+
+![Query 5 result: trials by funder](covid/query_5.png)
+
+</details>
+
 ---
 
-*More projects coming soon SQL and Power BI*
+## 2. Life expectancy in 2019
+
+I compared 183 countries using World Health Organization data (World Health Statistics 2020).
+
+### What I did
+
+- **Cleaned the data in Excel:** fixed number formats, removed repeated columns and renamed headings.
+- **Built a pivot table and chart** of the 10 countries with the highest life expectancy. [Download the workbook](life-expectancy/life_expectancy_cleaned.xlsx).
+
+### Main findings
+
+- **Highest:** Japan, at 84.26 years.
+- **Lowest:** Lesotho, at 50.75 years.
+- **Average across countries:** 72.5 years. Each country counts equally, whatever its population.
+- **Women lived longer than men in 181 of 183 countries.** The two exceptions in this data are Afghanistan and Qatar.
+
+![Bar chart of the 10 countries with the highest life expectancy in 2019, led by Japan](life-expectancy/top10_life_expectancy.png)
+
+The chart axis starts at 81.5 years, so the gaps between countries look bigger than they are.
+
+### Data note
+
+The workbook has one row for Canada dated 1920, which looks like an error in the data. It does not affect the 2019 results.
+
+---
+
+## Tools
+
+- **SQL (SQLite):** filtering, grouping, counts and averages
+- **Excel:** data cleaning, pivot tables and charts
+
+I used Claude, an AI tool, to help check and correct this page in December 2026.
