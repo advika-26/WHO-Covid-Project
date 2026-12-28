@@ -94,4 +94,3 @@ The workbook has one row for Canada dated 1920, which looks like an error in the
 - **SQL (SQLite):** filtering, grouping, counts and averages
 - **Excel:** data cleaning, pivot tables and charts
 
-I used Claude, an AI tool, to help check and correct this page in December 2026.
