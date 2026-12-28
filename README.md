@@ -9,7 +9,7 @@ I am building my data skills in Excel, SQL and Power BI.
 
 Analysis of the WHO World Health Statistics 2020 dataset, covering life expectancy trends across 180+ countries explored through Excel, SQL, and Power BI.
 
-## Excel — Data Cleaning & Visualisation
+## Excel: Data Cleaning & Visualisation
 
 **Skills:** Data cleaning, Pivot Tables, Data Visualisation
 
@@ -65,7 +65,7 @@ Analysis of the WHO World Health Statistics 2020 dataset, covering life expectan
 
 Analysis of 8,133 real COVID-19 clinical trials sourced from ClinicalTrials.gov explored through Excel and SQL.
 
-## Excel — Data Cleaning & Treemap Visualisation
+## Excel: Data Cleaning & Treemap Visualisation
 
 **Data:** ClinicalTrials.gov 8,133 COVID-19 clinical trials  
 **Skills:** Data cleaning, Pivot Tables, Treemap Visualisation
@@ -104,16 +104,16 @@ Analysis of 8,133 real COVID-19 clinical trials sourced from ClinicalTrials.gov 
 - Observational studies had far larger average enrollment (68,135) than Interventional (11,522)
 - Only 13% of trials were directly funded by Industry most funded by hospitals and universities
 
-**Query 1 — Countries with Most COVID-19 Trials**
+**Query 1: Countries with Most COVID-19 Trials**
 ![Query 1 - Countries](covid/Query%201%20SQL.png)
 
-**Query 2 — Most Common Trial Phases**
+**Query 2: Most Common Trial Phases**
 ![Query 2 - Phases](covid/Query%202%20SQL.png)
 
-**Query 3 — Trial Status Breakdown**
+**Query 3: Trial Status Breakdown**
 ![Query 3 - Status](covid/Query%203%20SQL.png)
 
-**Query 4 — Average Enrollment by Study Type**
+**Query 4: Average Enrollment by Study Type**
 ![Query 4 - Enrollment](covid/Query%204%20SQL.png)
 
 **Query 5 — Funding Sources**
